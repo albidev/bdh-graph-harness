@@ -12,6 +12,10 @@
   "keywords": ["obsidian", "bdh", "graph", "sync"],
   "author": "albi",
   "license": "MIT",
+  "overrides": {
+    "glob": "14.0.9",
+    "minimatch": "11.0.12"
+  },
   "devDependencies": {
     "@types/node": "^20.11.0",
     "builtin-modules": "^3.3.0",
