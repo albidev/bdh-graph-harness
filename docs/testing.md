@@ -11,7 +11,7 @@ pip install -r requirements-dev.txt
 
 Use the project interpreter explicitly (`.venv/bin/python`) so tests resolve the
 repository's declared dependencies. `requirements.txt` currently supports MCP SDK
-v2 (`mcp>=2.3.0,<3.0`); `mcp_server.py` retains the v1 import path as a legacy
+v2 (`mcp>=2.4.1,<3.0`); `mcp_server.py` retains the v1 import path as a legacy
 fallback. `tests/test_mcp_sdk_compat.py` validates whichever SDK major is installed,
 but CI currently exercises v2 only. See [compatibility.md](compatibility.md) for the
 verified support boundary.

@@ -37,7 +37,7 @@ from urllib.parse import quote
 
 try:
     # Legacy MCP SDK v1 path: FastMCP shipped inside the SDK. The declared and
-    # CI-tested dependency is currently MCP SDK v2 (`mcp>=2.3.0,<3.0`).
+    # CI-tested dependency is currently MCP SDK v2 (`mcp>=2.4.1,<3.0`).
     from mcp.server.fastmcp import FastMCP
 except ModuleNotFoundError as _exc:  # pragma: no cover - exercised by the v2 probe
     if "mcp.server.fastmcp" not in str(_exc):

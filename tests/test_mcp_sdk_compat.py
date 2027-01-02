@@ -1,6 +1,6 @@
 """The MCP server module must import against both MCP SDK majors.
 
-`requirements.txt` currently requires `mcp>=2.3.0,<3.0`. SDK v1 exposes
+`requirements.txt` currently requires `mcp>=2.4.1,<3.0`. SDK v1 exposes
 `FastMCP` at `mcp.server.fastmcp`. Under SDK v2 that path is gone — FastMCP was renamed to
 `MCPServer` and moved it to `mcp.server.mcpserver`. A bare v1-only import used to
 fail with `ModuleNotFoundError` whenever an environment resolved SDK v2; the
