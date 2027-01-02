@@ -13,8 +13,8 @@
   "author": "albi",
   "license": "MIT",
   "overrides": {
-    "glob": "14.0.9",
-    "minimatch": "11.0.12"
+    "glob": "15.0.14",
+    "minimatch": "11.0.26"
   },
   "devDependencies": {
     "@types/node": "^20.11.0",
